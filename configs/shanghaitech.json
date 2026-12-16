@@ -1,0 +1,28 @@
+{
+  "dataset": "ShanghaiTech",
+  "crops": 10,
+  "input_dim": 2048,
+  "alpha": 0.3,
+  "beta": 0.5,
+  "frames_per_segment": 16,
+  "test_videos": 199,
+  "test_frames": 142912,
+  "frame_labels_sha256": "4a47187039ec27e243d550eff75d76f7ccb70950d923a19b2bb04a44f0db663a",
+  "adapter_steps": 600,
+  "calibration_seed": 2024,
+  "prototype_seed": 2026,
+  "adapter_seed": 47003,
+  "adapter_batch_seed": 45004,
+  "detector_state_key": "model",
+  "adapter_state_key": "state",
+  "control_scores": {
+    "mlp": "mlp_fusion",
+    "mil_only_dual_memory": "memory_common_fusion"
+  },
+  "checkpoint_sha256": {
+    "detector": "95dee251c4d6cd9b8f777b9b7339a8e02a6bc50941469f1f93f0f9d2548dab66",
+    "dual_memory": "e8c97fe41d89ee285557ce024a81fde6a89aae1b1c5b4d11244c162048ef9a0d",
+    "mlp": "2332a320ecc78572dc6363d0b33e3b5ca304a509a94f5be1c17a13eee77f1141",
+    "mil_only_dual_memory": "4e1b5ce41ebb81f199d5afd69c2f519f9f6350bbea48b3a4115b9bd347ba3afa"
+  }
+}

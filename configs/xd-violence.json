@@ -1,0 +1,28 @@
+{
+  "dataset": "XD-Violence",
+  "crops": 5,
+  "input_dim": 1024,
+  "alpha": 0.3,
+  "beta": 0.5,
+  "frames_per_segment": 16,
+  "test_videos": 800,
+  "test_frames": 2330384,
+  "frame_labels_sha256": "e2f9260882450e9ccabe8deaaac63a54b94558db4197f3e329125bf36e3b3863",
+  "adapter_steps": 600,
+  "calibration_seed": 2023,
+  "prototype_seed": 2025,
+  "adapter_seed": 47002,
+  "adapter_batch_seed": 45003,
+  "detector_state_key": null,
+  "adapter_state_key": "model",
+  "control_scores": {
+    "mlp": "mlp_fusion",
+    "mil_only_dual_memory": "dual_memory_common_fusion"
+  },
+  "checkpoint_sha256": {
+    "detector": "89b72acd9dd9ad146ed34fe3a937eb18b4d957817e51ef2fa23eea791c557e6d",
+    "dual_memory": "4e73e304a9d4d08e5b70dd534998c4f4ad5dd04fefa499b0b73d773c286031e8",
+    "mlp": "8014dae864661516b0be0b4d9d59088f35bf945b994e8da7d89a50f6f6b13b93",
+    "mil_only_dual_memory": "73e14e129c7a93e664557dce445805013b1fadbf4d4dcdc15afda217b3813177"
+  }
+}

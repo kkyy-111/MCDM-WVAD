@@ -1,0 +1,13 @@
+dataset,checkpoint,adapter,fusion_original_to_refined,ROC_AUC_pct,AP_pct,PR_trapezoid_pct
+ShanghaiTech,pipeline seed 2023,full_dual_memory,50:50,95.20272061042188,52.247227619435236,52.19907352474038
+ShanghaiTech,pipeline seed 2023,full_dual_memory,70:30,95.12480169529715,51.06104823569703,51.011521014106485
+ShanghaiTech,pipeline seed 2023,mlp,50:50,94.98598563283008,49.37347837560475,49.322727086852325
+ShanghaiTech,pipeline seed 2023,mlp,70:30,94.98505032215246,49.220381090041705,49.168634227670424
+ShanghaiTech,pipeline seed 2023,mil_only_dual_memory,50:50,94.99415814998325,49.42866313043845,49.37790150787467
+ShanghaiTech,pipeline seed 2023,mil_only_dual_memory,70:30,94.98868813398235,49.2513829004357,49.19963288712287
+XD-Violence,historical high B1 used in the paper,full_dual_memory,50:50,94.96223742472206,85.22461185016033,85.22434740161805
+XD-Violence,historical high B1 used in the paper,full_dual_memory,70:30,94.96154146821796,85.31644730123203,85.3161881882426
+XD-Violence,historical high B1 used in the paper,mlp,50:50,94.68275453237837,84.76006143500003,84.75979313446037
+XD-Violence,historical high B1 used in the paper,mlp,70:30,94.70914180258745,84.84854446926857,84.84828095658033
+XD-Violence,historical high B1 used in the paper,mil_only_dual_memory,50:50,94.68306275451407,84.75740252440156,84.7571341767889
+XD-Violence,historical high B1 used in the paper,mil_only_dual_memory,70:30,94.71068960497986,84.84899123067602,84.84872769597547

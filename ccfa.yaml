@@ -1,0 +1,30 @@
+version: "0.4.0"
+project:
+  title: "MCDM-WVAD: Multi-Center Scoring and Dual-Memory Probability Refinement for Weakly Supervised Video Anomaly Detection"
+  short_name: "MCDM-WVAD"
+  root: "."
+target_venue:
+  name: "The Visual Computer"
+  year: ""
+  mode: "review"
+stage:
+  current: "scaffolded"
+  gate: "not_started"
+  updated_at: "2026-12-13"
+artifacts:
+  manuscript: null
+  bibliography: null
+  figures: null
+  tables: "experiments/adapter-ablation.csv"
+  experiments: "experiments/"
+  reviews: null
+  submission: "submission/"
+claims: []
+experiments: []
+reviews: []
+revision_ledger:
+  path: null
+  status: "not_started"
+submission_checks:
+  path: "submission/checks.md"
+  status: "in_progress"

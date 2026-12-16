@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mcdm-wvad"
+version = "0.1.0"
+description = "Multi-center scoring and dual-memory refinement for weakly supervised video anomaly detection"
+license = "MIT"
+requires-python = ">=3.10"
+dependencies = ["numpy==2.2.6", "scikit-learn==1.7.2"]
+
+[project.optional-dependencies]
+model = ["torch==2.7.1"]
+
+[tool.setuptools.packages.find]
+include = ["mcdm_wvad*"]
+namespaces = false
+
+[tool.setuptools.package-data]
+"mcdm_wvad.centers" = ["method_source_hashes.json", "_method_sources/*.py"]
